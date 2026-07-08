@@ -1,0 +1,142 @@
+{
+    "dataset": {
+        "total_reviews": 6943,
+        "discovery_reviews": 283,
+        "discovery_percentage": 4.08,
+        "average_rating": 3.33,
+        "average_discovery_score": 9.19,
+        "average_priority_score": 10.86
+    },
+    "ratings": {
+        "1": 74,
+        "2": 24,
+        "3": 36,
+        "4": 32,
+        "5": 117
+    },
+    "countries": {
+        "IN": 163,
+        "AU": 38,
+        "CA": 32,
+        "US": 31,
+        "SG": 10,
+        "GB": 5,
+        "NZ": 4
+    },
+    "categories": {
+        "playlist": 149,
+        "discovery": 120,
+        "recommendation": 90,
+        "repetition": 64,
+        "artist": 43,
+        "personalization": 36
+    },
+    "spotify_features": {
+        "playlist": 69,
+        "smart shuffle": 13,
+        "radio": 10,
+        "discover weekly": 9,
+        "ai dj": 9,
+        "release radar": 5,
+        "daily mix": 1
+    },
+    "top_terms": {
+        "playlist": 69,
+        "shuffle": 49,
+        "playlists": 44,
+        "recommendations": 31,
+        "artists": 31,
+        "variety": 30,
+        "discover": 24,
+        "new music": 24,
+        "recommend": 21,
+        "over and over": 16,
+        "same songs": 16,
+        "personalized": 14,
+        "my music": 14,
+        "smart shuffle": 13,
+        "artist": 13
+    },
+    "top_reviews": [
+        {
+            "original_review_id": 5794,
+            "priority_score": 71,
+            "rating": 3,
+            "country": "AU",
+            "matched_terms": "boring,discover,discover weekly,over and over,release radar,repeat,repetitive,same song,same songs,shuffle,smart shuffle",
+            "review": "Wish it would give me more range in music not just repeat the same song over and over again. Discover weekly and release radar seems to be so repetitive and starting to get boring. Even the smart shuffle just cycles the same songs"
+        },
+        {
+            "original_review_id": 3153,
+            "priority_score": 38,
+            "rating": 5,
+            "country": "IN",
+            "matched_terms": "daily mix,discover,discover weekly,indie,new music,release radar",
+            "review": "Spotify is the best for discovering new music. The Daily Mix, Discover Weekly, and Release Radar always put me on to new K-pop, indie, and chill tracks I end up loving."
+        },
+        {
+            "original_review_id": 5433,
+            "priority_score": 29,
+            "rating": 5,
+            "country": "US",
+            "matched_terms": "discover,discover weekly,playlist,playlists,radio,release radar",
+            "review": "Seriously if someone told me, I could only use one app for the rest of my life this would be it. Their Radio suggestions are incredible. The Discover weekly playlist that has custom curated for you. Every week is beautiful and the release radar playlist is major for finding new sauce for mix. Feels like every time I wish there were a certain feature, they read my mind, figure it out, and add it. (for example adding a song to multiple playlists at once) thank you for being the greatest and most essential app of all time. Take my money forever. Dang."
+        },
+        {
+            "original_review_id": 605,
+            "priority_score": 29,
+            "rating": 2,
+            "country": "IN",
+            "matched_terms": "genres,over and over,playlist,playlists,same songs,variety",
+            "review": "It's gotten worse with time Podcasts- autoplay used to go through my followed list and play next un-listened to, no replays already listened to content Needs a \"remove from suggested\" option Plays the same songs over and over in most of my Spotify created playlists Would like the option to listen to a variety of genres in a Spotify made playlist I pay for a family plan but only one person can listen to audiobooks"
+        },
+        {
+            "original_review_id": 765,
+            "priority_score": 28,
+            "rating": 4,
+            "country": "IN",
+            "matched_terms": "algorithm,diverse,music taste,new music,personalized,recommended,taste",
+            "review": "I listen to everything—from high-energy Phonk and hype bangers to chill study tracks and soulful classics. Spotify’s algorithm handles my diverse music taste perfectly. The personalized mixes and \"Recommended Stations\" always introduce me to great new music based on what I’m currently vibing with, and the UI makes it easy to jump between totally different moods. However, the amount of ads on the free tier is getting out of hand. It completely breaks the vibe when you go from a smooth, emotional."
+        },
+        {
+            "original_review_id": 6489,
+            "priority_score": 28,
+            "rating": 3,
+            "country": "CA",
+            "matched_terms": "ai dj,algorithm,discover,discover weekly,playlists",
+            "review": "While I’m a long-term fan and heavy user of the platform, persistent dissatisfaction has accompanied the experience on 3 main points.   Firstly the interface continues in a dated idea of how modern UI can be.  Second, the home page and the suggestions of what I might like have always offered me so much of what I have never and won’t ever listen to.  Lastly that singular option of a ridiculous voice and manner of the ai DJ.  It’s absurd and jarring.  \nThat said, other aspects of the algorithm are great.  Discover Weekly has given me so much over the years, so for now it remains the home of my countless playlists."
+        },
+        {
+            "original_review_id": 5211,
+            "priority_score": 27,
+            "rating": 1,
+            "country": "US",
+            "matched_terms": "new songs,over and over,playlist,repeating,shuffle",
+            "review": "I added new songs list to my playlist and the shuffle keeps repeating the same old songs over and over"
+        },
+        {
+            "original_review_id": 510,
+            "priority_score": 25,
+            "rating": 5,
+            "country": "IN",
+            "matched_terms": "discover,discover weekly,playlists,recommendations,variety",
+            "review": "Spotify makes discovering and enjoying music effortless. The recommendations are spot-on, playlists like Discover Weekly always introduce something new, and offline downloads are perfect for travel. Podcasts add even more variety. Smooth interface, great sound quality, and it fits seamlessly into daily life. Genuinely hard to imagine music without it."
+        },
+        {
+            "original_review_id": 6517,
+            "priority_score": 25,
+            "rating": 4,
+            "country": "CA",
+            "matched_terms": "ai dj,artist,same artist,same songs",
+            "review": "Everything is great except the AI DJ. Its super annoying always plays the same songs instead of at least playing some other songs from the same artist. You could do much better!"
+        },
+        {
+            "original_review_id": 4645,
+            "priority_score": 25,
+            "rating": 1,
+            "country": "IN",
+            "matched_terms": "keeps playing,my music,playlist,same songs,shuffle",
+            "review": "It really sucks right now. My music keeps pausing on its own and I can't see what song is playing. Just too many issues with new updates Edit: works a lot better since this review however the same songs on my Playlist keeps playing all the time on shuffle. I tried clearing cache but the same thing keeps happening"
+        }
+    ]
+}
